@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/black"
+    android:paddingTop="24dp"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_marginTop="40dp"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_pill"
+        android:layout_marginLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@+id/txtfirst"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/image"
+        android:text="Signup"
+        android:textColor="@color/white"/>
+    <EditText
+        android:id="@+id/edtEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:hint="Email Address"
+        android:textColorHint="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/edt_background"
+        app:layout_constraintTop_toBottomOf="@id/txtfirst"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/edtPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:hint="Password"
+        android:textColorHint="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/edt_background"
+        app:layout_constraintTop_toBottomOf="@id/edtEmail"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/edtPassword1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:hint="Confirm Password"
+        android:textColorHint="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/edt_background"
+        app:layout_constraintTop_toBottomOf="@id/edtPassword"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName"
+        android:hint="FullName"
+        android:textColorHint="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/edt_background"
+        app:layout_constraintTop_toBottomOf="@id/edtPassword1"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/edtAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPostalAddress"
+        android:hint="Address"
+        android:textColorHint="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/edt_background"
+        app:layout_constraintTop_toBottomOf="@id/edtName"
+        android:layout_marginTop="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/rdBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="10dp"
+        android:checkedButton="@id/rdMale"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtAddress">
+
+        <RadioButton
+            android:id="@+id/rdMale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Male"
+            android:textSize="15sp"
+            android:textColor="@color/white"/>
+        <RadioButton
+            android:id="@+id/rdFemale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Female"
+            android:textSize="15sp"
+            android:textColor="@color/white"/>
+
+    </RadioGroup>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/login_btn"
+        android:hint="Sign up"
+        android:textColorHint="@color/purple_500"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rdBtn"/>
+    <TextView
+        android:id="@+id/hac"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:text="Already have an account?"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnSignup"/>
+
+    <TextView
+        android:id="@+id/txtLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/login_btn"
+        android:hint="Login"
+        android:textColorHint="@color/purple_500"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/hac"
+        app:layout_constraintTop_toBottomOf="@id/btnSignup"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
